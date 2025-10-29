@@ -1,0 +1,94 @@
+/* Main Content Background */
+main {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    min-height: 100vh;
+}
+
+/* Header Text Colors */
+main h2 {
+    color: #1e293b !important;
+}
+
+main p {
+    color: #475569 !important;
+}
+
+/* User Info Display */
+.user-info-display {
+    color: #1e293b !important;
+    font-weight: 600;
+}
+
+/* Logo Box Design */
+.logo-container .logo {
+    background: linear-gradient(135deg, #1557bb, #213f8a);
+    box-shadow: 0 4px 15px rgba(21, 87, 187, 0.3);
+    animation: pulse 2s infinite;
+    color: white !important;
+    font-weight: bold;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 4px 15px rgba(21, 87, 187, 0.3);
+    }
+    50% {
+        box-shadow: 0 4px 25px rgba(21, 87, 187, 0.6);
+    }
+    100% {
+        box-shadow: 0 4px 15px rgba(21, 87, 187, 0.3);
+    }
+}
+
+/* Glass Card Update for Light Background */
+.glass-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    color: #1f2937;
+}
+
+.glass-card span {
+    color: #374151;
+    font-weight: 600;
+}
+
+.glass-card input, .glass-card textarea {
+    background: rgba(255, 255, 255, 0.9);
+    color: #1f2937;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+}
+
+.glass-card input:focus, .glass-card textarea:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Update Button */
+.glass-card button {
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.glass-card button:hover {
+    background: linear-gradient(135deg, #1d4ed8, #1e40af);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
